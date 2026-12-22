@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20611: Academic Pragmatic Clinical Trials in Migraine Prevention",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20611: Academic Pragmatic Clinical Trials in Migraine Prevention (Sacco et al., Cephalalgia 2024)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "pragmatic-trials",
+    "migraine-prevention",
+    "clinical-epidemiology",
+    "hlth-20611"
+  ]
+}
